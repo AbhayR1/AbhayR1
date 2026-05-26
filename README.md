@@ -1,6 +1,6 @@
 # Hi, I'm Abhay Rooplall! 👋
 
-I am a third-year Computer Science student at the University of Pretoria, passionate about building scalable backend architectures, full-stack systems, and intelligent machine learning frameworks[cite: 2]. I thrive on solving complex problems by bridging the gap between mathematical theory and production-ready code.
+I am a third-year Computer Science student at the University of Pretoria, passionate about building scalable backend architectures, full-stack systems, and intelligent machine learning frameworks. I thrive on solving complex problems by bridging the gap between mathematical theory and production-ready code.
 
 ### 🛠 Tech Stack & Tools
 <p align="left">
@@ -19,11 +19,11 @@ I am a third-year Computer Science student at the University of Pretoria, passio
 ---
 
 ### 🚀 Featured Projects
-* **[OptiGrid - Energy Management System](https://github.com/COS301-SE-2026/OptiGrid):** A high-throughput telemetry architecture built with InfluxDB and Python for real-time sensor anomaly detection and system optimization[cite: 2].
-* **[AI Models from Scratch](https://github.com/AbhayR1/ai-models-from-scratch):** A self-directed research repository where I implement machine learning paradigms and neural network components using only NumPy to master core mathematical foundations[cite: 2].
+* **[OptiGrid - Energy Management System](https://github.com/COS301-SE-2026/OptiGrid):** A high-throughput telemetry architecture built with InfluxDB and Python for real-time sensor anomaly detection and system optimization.
+* **[AI Models from Scratch](https://github.com/AbhayR1/ai-models-from-scratch):** A self-directed research repository where I implement machine learning paradigms and neural network components using only NumPy to master core mathematical foundations.
 
 ---
 
 ### 📬 Let's Connect
-* **LinkedIn:** [linkedin.com/in/abhay-rooplall/](https://www.linkedin.com/in/abhay-rooplall/)[cite: 2]
-* **Email:** [abhayrooplall@gmail.com](mailto:abhayrooplall@gmail.com)[cite: 2]
+* **LinkedIn:** [linkedin.com/in/abhay-rooplall/](https://www.linkedin.com/in/abhay-rooplall/)
+* **Email:** [abhayrooplall@gmail.com](mailto:abhayrooplall@gmail.com)
