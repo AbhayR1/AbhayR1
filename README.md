@@ -3,11 +3,18 @@
 I am a third-year Computer Science student at the University of Pretoria, passionate about building scalable backend architectures, full-stack systems, and intelligent machine learning frameworks[cite: 2]. I thrive on solving complex problems by bridging the gap between mathematical theory and production-ready code.
 
 ### 🛠 Tech Stack & Tools
-* **Languages:** Python, Java, C++, SQL, JavaScript (Node.js), HTML5, CSS3[cite: 2].
-* **Web & Frontend:** React, Next.js[cite: 2].
-* **Data Science & AI:** Pandas, NumPy, Scikit-learn, Optuna[cite: 2].
-* **Databases & Caching:** PostgreSQL, Supabase, InfluxDB, Redis[cite: 2].
-* **DevOps & Systems:** Docker, Git, Linux/WSL[cite: 2].
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+</p>
 
 ---
 
