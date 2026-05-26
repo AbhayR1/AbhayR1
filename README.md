@@ -19,8 +19,8 @@ I am a third-year Computer Science student at the University of Pretoria, passio
 ---
 
 ### 🚀 Featured Projects
-* **[OptiGrid - Energy Management System](https://github.com/AbhayR1/optigrid-repo-link):** A high-throughput telemetry architecture built with InfluxDB and Python for real-time sensor anomaly detection and system optimization[cite: 2].
-* **[AI Models from Scratch](https://github.com/AbhayR1/ai-from-scratch-repo-link):** A self-directed research repository where I implement machine learning paradigms and neural network components using only NumPy to master core mathematical foundations[cite: 2].
+* **[OptiGrid - Energy Management System](https://github.com/COS301-SE-2026/OptiGrid):** A high-throughput telemetry architecture built with InfluxDB and Python for real-time sensor anomaly detection and system optimization[cite: 2].
+* **[AI Models from Scratch](https://github.com/AbhayR1/ai-models-from-scratch):** A self-directed research repository where I implement machine learning paradigms and neural network components using only NumPy to master core mathematical foundations[cite: 2].
 
 ---
 
